@@ -29,4 +29,4 @@
 
 ## Ground Rule
 - [커밋 컨벤션](https://github.com/FRONTENDSCHOOLPLUS2/PODA/wiki/커밋-컨벤션)
-- [코드 컨벤션](https://github.com/FRONTENDSCHOOLPLUS2/PODA/wiki/🔖-코드-컨벤션)
+- [🔖 코드 컨벤션](https://github.com/FRONTENDSCHOOLPLUS2/PODA/wiki/🔖-코드-컨벤션)
